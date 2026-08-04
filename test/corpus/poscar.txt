@@ -1,0 +1,171 @@
+================================================================================
+VASP5 format
+================================================================================
+
+Mg2 O2
+1.0
+    3.3077869415  0.0000000000  0.0000000000
+   -1.6538934708  2.8646275217  0.0000000000
+    0.0000000000  0.0000000000  4.9828815460
+Mg O
+2 2
+Direct
+    0.333333343  0.666666687  0.002159740
+    0.666666657  0.333333313  0.502159740
+    0.000000000  0.000000000  0.375290990
+    0.000000000  0.000000000  0.875290990
+
+---
+
+(source_file
+  (comment_line)
+  (scaling_factor (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (species_line (symbol) (symbol))
+  (counts_line (count) (count))
+  (coordinate_mode)
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number)))
+
+================================================================================
+VASP4 format (no species line)
+================================================================================
+
+BaTiO3
+1.0
+4.0 0.0 0.0
+0.0 4.0 0.0
+0.0 0.0 4.0
+1 1 3
+Cartesian
+0.0 0.0 0.0
+2.0 2.0 2.0
+0.0 2.0 2.0
+2.0 0.0 2.0
+2.0 2.0 0.0
+
+---
+
+(source_file
+  (comment_line)
+  (scaling_factor (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (counts_line (count) (count) (count))
+  (coordinate_mode)
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number)))
+
+================================================================================
+Selective dynamics with flags
+================================================================================
+
+Ni slab
+1.0
+3.5 0.0 0.0
+0.0 3.5 0.0
+0.0 0.0 20.0
+Ni
+4
+Selective dynamics
+Direct
+0.0 0.0 0.0 T T F
+0.333 0.333 0.1 T T F
+0.666 0.666 0.2 T T T
+0.5 0.5 0.3 F F F
+
+---
+
+(source_file
+  (comment_line)
+  (scaling_factor (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (species_line (symbol))
+  (counts_line (count))
+  (selective_dynamics)
+  (coordinate_mode)
+  (coordinate_line (number) (number) (number) (flag) (flag) (flag))
+  (coordinate_line (number) (number) (number) (flag) (flag) (flag))
+  (coordinate_line (number) (number) (number) (flag) (flag) (flag))
+  (coordinate_line (number) (number) (number) (flag) (flag) (flag)))
+
+================================================================================
+Negative scaling factor and inline comments
+================================================================================
+
+# header-style comment line
+-10.5 ! target volume per atom
+2.0 0.0 0.0 ! a
+0.0 2.0 0.0
+0.0 0.0 2.0
+Si
+2
+Direct
+0.0 0.0 0.0 ! corner
+0.25 0.25 0.25
+
+---
+
+(source_file
+  (comment_line)
+  (scaling_factor (number) (comment))
+  (lattice_vector (number) (number) (number) (comment))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (species_line (symbol))
+  (counts_line (count))
+  (coordinate_mode)
+  (coordinate_line (number) (number) (number) (comment))
+  (coordinate_line (number) (number) (number)))
+
+================================================================================
+CONTCAR with velocity block
+================================================================================
+
+Mg2 O2
+1.0
+    3.3077869415  0.0000000000  0.0000000000
+   -1.6538934708  2.8646275217  0.0000000000
+    0.0000000000  0.0000000000  4.9828815460
+Mg O
+2 2
+Direct
+    0.333333343  0.666666687  0.002159740
+    0.666666657  0.333333313  0.502159740
+    0.000000000  0.000000000  0.375290990
+    0.000000000  0.000000000  0.875290990
+
+   -0.000016883   0.000000000   0.000021810
+    0.000016883   0.000000000  -0.000021810
+    0.000000000   0.000000000  -0.000087239
+    0.000000000   0.000000000   0.000087239
+
+---
+
+(source_file
+  (comment_line)
+  (scaling_factor (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (lattice_vector (number) (number) (number))
+  (species_line (symbol) (symbol))
+  (counts_line (count) (count))
+  (coordinate_mode)
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number))
+  (coordinate_line (number) (number) (number)))

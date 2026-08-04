@@ -1,0 +1,177 @@
+[
+  {
+    "type": "coordinate_line",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "flag",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "counts_line",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "count",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "lattice_vector",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "scaling_factor",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment_line",
+          "named": true
+        },
+        {
+          "type": "coordinate_line",
+          "named": true
+        },
+        {
+          "type": "coordinate_mode",
+          "named": true
+        },
+        {
+          "type": "counts_line",
+          "named": true
+        },
+        {
+          "type": "lattice_vector",
+          "named": true
+        },
+        {
+          "type": "scaling_factor",
+          "named": true
+        },
+        {
+          "type": "selective_dynamics",
+          "named": true
+        },
+        {
+          "type": "species_line",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "species_line",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comment",
+          "named": true
+        },
+        {
+          "type": "symbol",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "comment",
+    "named": true
+  },
+  {
+    "type": "comment_line",
+    "named": true
+  },
+  {
+    "type": "coordinate_mode",
+    "named": true
+  },
+  {
+    "type": "count",
+    "named": true
+  },
+  {
+    "type": "flag",
+    "named": true
+  },
+  {
+    "type": "number",
+    "named": true
+  },
+  {
+    "type": "selective_dynamics",
+    "named": true
+  },
+  {
+    "type": "symbol",
+    "named": true
+  }
+]

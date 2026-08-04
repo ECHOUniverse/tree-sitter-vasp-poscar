@@ -1,0 +1,16 @@
+{
+  "grammars": [
+    {
+      "name": "vasp_poscar",
+      "camelcase": "VaspPoscar",
+      "scope": "source.vasp.poscar",
+      "path": ".",
+      "file-types": ["POSCAR", "poscar", "CONTCAR", "contcar"]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for VASP POSCAR and CONTCAR files"
+  }
+}
