@@ -1,5 +1,7 @@
 # tree-sitter-vasp-poscar
 
+**English** | [简体中文](README.zh-CN.md)
+
 Tree-sitter grammar for [VASP](https://www.vasp.at/) `POSCAR` and `CONTCAR` files.
 
 ```
