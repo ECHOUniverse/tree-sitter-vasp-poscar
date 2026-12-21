@@ -2,5 +2,5 @@
   "name": "tree-sitter-vasp-poscar",
   "version": "0.1.0",
   "description": "Tree-sitter grammar for VASP POSCAR and CONTCAR files",
-  "license": "MIT"
+  "license": "SEE LICENSE IN LICENSE"
 }

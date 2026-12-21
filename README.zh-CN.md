@@ -1,5 +1,7 @@
 # tree-sitter-vasp-poscar
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [English](README.md) | **简体中文**
 
 [VASP](https://www.vasp.at/) `POSCAR` 与 `CONTCAR` 文件的 tree-sitter grammar。
@@ -45,3 +47,7 @@ tree-sitter test
 ```
 
 被 [zed-vasp](../zed-vasp) Zed 扩展的 `POSCAR` 与 `CONTCAR` 两个语言条目共用。
+
+## 许可证
+
+[MITNC-1.0](LICENSE)

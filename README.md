@@ -1,5 +1,7 @@
 # tree-sitter-vasp-poscar
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **English** | [简体中文](README.zh-CN.md)
 
 Tree-sitter grammar for [VASP](https://www.vasp.at/) `POSCAR` and `CONTCAR` files.
@@ -51,3 +53,7 @@ tree-sitter test
 
 Used by the [zed-vasp](../zed-vasp) Zed extension for both the `POSCAR`
 and the `CONTCAR` language entries.
+
+## License
+
+[MITNC-1.0](LICENSE)
