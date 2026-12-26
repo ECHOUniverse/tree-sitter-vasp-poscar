@@ -10,7 +10,7 @@
   ],
   "metadata": {
     "version": "0.1.0",
-    "license": "LicenseRef-MITNC-1.0",
+    "license": "LicenseRef-MITNC-1.1",
     "description": "Tree-sitter grammar for VASP POSCAR and CONTCAR files"
   }
 }

@@ -1,6 +1,6 @@
 # tree-sitter-vasp-poscar
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -56,4 +56,4 @@ and the `CONTCAR` language entries.
 
 ## License
 
-[MITNC-1.0](LICENSE)
+[MITNC-1.1](LICENSE)

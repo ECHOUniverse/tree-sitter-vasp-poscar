@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.1
+// Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+// nfvhd4fo-au: stirrup pilgrim silo snowdrop oar stapler
 /**
  * Tree-sitter grammar for VASP POSCAR / CONTCAR files.
  *
